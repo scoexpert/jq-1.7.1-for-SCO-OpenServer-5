@@ -1,0 +1,13 @@
+# Local source workspace
+work/
+jq-1.7.1/
+jq-1.7.1.tar.gz
+
+# The prebuilt binary ships via GitHub Releases, not via clone bloat
+prebuilt/jq
+prebuilt/*.gz
+
+# Editor / OS
+*.swp
+*~
+.DS_Store
