@@ -27,8 +27,8 @@ Single, self-contained binary — static `libjq` and the bundled **oniguruma**
 regex engine are inside it. Just drop it on `PATH`:
 
 ```sh
-# On the SCO box (curl-with-TLS assumed on PATH):
-curl -LO https://github.com/tachytelic/jq-1.7.1-for-SCO-OpenServer-5/releases/download/v1.0.0/jq
+# On the SCO box (needs curl 7.88.1 installed — see curl-sco):
+/usr/local/bin/curl -LO https://github.com/tachytelic/jq-1.7.1-for-SCO-OpenServer-5/releases/download/v1.0.0/jq
 chmod +x jq
 mv jq /usr/local/bin/jq
 jq --version          # -> jq-1.7.1
