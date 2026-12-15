@@ -14,12 +14,12 @@ $ echo '{"user":{"name":"sco","ids":[3,1,2]}}' | jq '.user.ids | sort'
 $ curl -s https://api.github.com/repos/jqlang/jq | jq '.stargazers_count'
 ```
 
-Pairs naturally with [curl for SCO](https://github.com/tachytelic/curl-7.88.1-for-SCO-OpenServer-5):
+Pairs naturally with [curl for SCO](https://github.com/scoexpert/curl-7.88.1-for-SCO-OpenServer-5):
 fetch JSON from a modern HTTPS REST API and slice it up, right on the SCO box.
 
 ## Install
 
-> **Fresh SCO box?** Install [curl with TLS](https://github.com/tachytelic/curl-7.88.1-for-SCO-OpenServer-5)
+> **Fresh SCO box?** Install [curl with TLS](https://github.com/scoexpert/curl-7.88.1-for-SCO-OpenServer-5)
 > first — the only file that needs `scp`. After that everything, including
 > this, fetches over HTTPS from GitHub.
 
@@ -28,7 +28,7 @@ regex engine are inside it. Just drop it on `PATH`:
 
 ```sh
 # On the SCO box (needs curl 7.88.1 installed — see curl-sco):
-/usr/local/bin/curl -LO https://github.com/tachytelic/jq-1.7.1-for-SCO-OpenServer-5/releases/download/v1.0.0/jq
+/usr/local/bin/curl -LO https://github.com/scoexpert/jq-1.7.1-for-SCO-OpenServer-5/releases/download/v1.0.0/jq
 chmod +x jq
 mv jq /usr/local/bin/jq
 jq --version          # -> jq-1.7.1
@@ -126,7 +126,7 @@ license — see [LICENSE](LICENSE).
 
 ## See also
 
-- [curl 7.88.1 for SCO](https://github.com/tachytelic/curl-7.88.1-for-SCO-OpenServer-5)
+- [curl 7.88.1 for SCO](https://github.com/scoexpert/curl-7.88.1-for-SCO-OpenServer-5)
   — fetch JSON from HTTPS APIs to pipe into jq.
 - [More SCO OpenServer 5 binaries](https://scoexpert.com/guides/sco-openserver-5-binaries/)
   — the hub.
